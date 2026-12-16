@@ -1,0 +1,12 @@
+* text=auto
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.avif binary
+*.SLDPRT binary
+*.SLDASM binary
+*.DWG binary
+*.3mf binary
+*.3MF binary

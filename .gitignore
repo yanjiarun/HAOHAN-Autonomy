@@ -1,0 +1,13 @@
+# Exports and temporary files.
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.7z
+*.mp4
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

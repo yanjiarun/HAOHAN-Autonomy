@@ -1,0 +1,59 @@
+/* Shared by VS Code Markdown preview and Markdown PDF. */
+@page { size: A4 portrait; margin: 15mm; }
+
+body {
+  box-sizing: border-box;
+  max-width: 180mm;
+  margin: 24px auto;
+  padding: 0 12px;
+  background: #fff;
+  color: #222;
+  font: 11pt/1.6 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+h1, h2, h3 {
+  color: #000;
+  border: 0;
+  break-after: avoid;
+}
+h1 { font-size: 23pt; }
+h2 { margin-top: 22px; font-size: 16pt; }
+img { max-width: 100%; height: auto; }
+a { color: #245a78; text-decoration: none; overflow-wrap: anywhere; }
+
+table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 10pt;
+  line-height: 1.5;
+}
+table th, table td {
+  box-sizing: border-box;
+  padding: 7px 6px;
+  border: 1px solid #d9d9d9;
+  vertical-align: middle;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+table th { background: #f2f3f4; color: #000; text-align: center !important; }
+td { background: #fff; }
+th:nth-child(1), td:nth-child(1) { width: 7%; text-align: center !important; }
+th:nth-child(2), td:nth-child(2) { width: 24%; }
+th:nth-child(3), td:nth-child(3) { width: 22%; text-align: center; }
+th:nth-child(4), td:nth-child(4) { width: 8%; text-align: center; }
+th:nth-child(5), td:nth-child(5) { width: 39%; }
+td img { display: block; max-height: 32mm; margin: auto; object-fit: contain; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+
+@media print {
+  body { max-width: none; margin: 0; padding: 0; }
+  th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+
+table tr:has(.group-start) > td {
+  border-top: 2px solid #000;
+}
