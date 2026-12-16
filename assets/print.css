@@ -57,3 +57,22 @@ tr { break-inside: avoid; page-break-inside: avoid; }
 table tr:has(.group-start) > td {
   border-top: 2px solid #000;
 }
+
+@media print {
+  table {
+    line-height: 1.4;
+  }
+
+  table th, table td {
+    padding: 4px 6px;
+  }
+
+  table td img {
+    max-height: 24mm;
+  }
+
+  h2 {
+    margin-top: 14px;
+    margin-bottom: 8px;
+  }
+}
